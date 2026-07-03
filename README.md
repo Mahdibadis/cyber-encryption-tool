@@ -1,16 +1,64 @@
-# React + Vite
+# 🔐 SecureCrypt
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern cybersecurity encryption workspace built with React, designed to securely encrypt and decrypt text and files through a clean, cyber-themed interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
+👉 https://YOUR-VERCEL-LINK.vercel.app
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📌 Overview
 
-## Expanding the Oxlint configuration
+SecureCrypt is a frontend encryption tool that simulates a cybersecurity-grade workspace. It allows users to encrypt and decrypt sensitive text and files using a simple interface, inspired by SOC dashboards and cybersecurity tools.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+The goal of this project is to demonstrate:
+- Secure client-side encryption workflows
+- Modern React UI design
+- Cybersecurity-themed interface engineering
+- Production deployment using Vercel
+
+---
+
+## ⚙️ Features
+
+### 🔐 Encryption Engine
+- Text encryption & decryption
+- File encryption & secure download
+- Password-based security layer
+
+### 🧠 User Experience
+- Clean tab-based interface (Text / Files)
+- Centered SaaS-style layout
+- Responsive design (mobile + desktop)
+
+### 🌌 Cyber UI
+- Animated cyber background (matrix-style effect)
+- Dark SOC-inspired interface
+- Glassmorphism UI components
+
+---
+
+## 🧪 Tech Stack
+
+- React.js
+- JavaScript (ES6+)
+- Tailwind CSS (or custom CSS)
+- React Hot Toast
+- HTML5 File API
+
+---
+
+---
+
+## 🧠 What I Learned
+
+- Handling encryption logic in frontend applications
+- File manipulation using browser APIs
+- State management in React
+- UI/UX design inspired by cybersecurity dashboards
+- Deploying production apps with Vercel
+
+---
+
